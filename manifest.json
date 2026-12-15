@@ -1,0 +1,12 @@
+{
+  "name": "Birdy",
+  "short_name": "Birdy",
+  "description": "Birdy Music Player by Indra - Copyright 2026",
+  "start_url": "birdy.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ff3d00",
+  "icons": [
+    { "src": "birdy-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
