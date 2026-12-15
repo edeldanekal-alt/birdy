@@ -23,8 +23,12 @@ jobs:
         with:
           node-version: 24
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+      - name: Check Android SDK Bawaan GitHub
+        run: |
+          echo "ANDROID_HOME=$ANDROID_HOME"
+          ls $ANDROID_HOME
+          java -version
+          node --version
 
       - name: Install Bubblewrap
         run: npm install -g @bubblewrap/cli
