@@ -1,12 +1,27 @@
 {
   "name": "Birdy",
   "short_name": "Birdy",
-  "description": "Birdy Music Player by Indra - Copyright 2026",
+  "description": "Birdy Music Player by Indra - Play your favorite music offline, elegant black glass design. Copyright 2026 Indra.",
+  "lang": "id",
   "start_url": "birdy.html",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#000000",
   "theme_color": "#ff3d00",
+  "categories": ["music", "entertainment", "media"],
   "icons": [
-    { "src": "birdy-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    {
+      "src": "birdy-icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "birdy-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }
